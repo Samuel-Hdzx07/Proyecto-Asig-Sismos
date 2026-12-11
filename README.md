@@ -86,8 +86,11 @@ Las propuestas P01–P03 están registradas en los issues [#1](https://github.co
 - [Análisis del esquema](analisis-del-esquema.pdf).
 - [Comparación EER–relacional del bloque asignado](comparacion-eer-relacional.pdf).
 - [Cambio de réplicas sísmicas en SQL](cambios/cambio-Samuel-Hdzx07.sql) y [explicación del cambio](cambios/cambio-Samuel-Hdzx07.pdf).
+- [Cambio de identidad territorial en SQL](cambios/cambio-Actronix09.sql) y [nota del cambio](cambios/nota-Actronix09.md), de Adrian (P04, [issue #6](https://github.com/Samuel-Hdzx07/Proyecto-Asig-Sismos/issues/6)).
 
 El cambio de Samuel se ejecutó el 20/10/2026 sobre `sismos_p3_samuel_final_20261020`, copia de `datawarehouse`: 159,305 candidatos, cero violaciones del criterio y consulta nueva con resultados. Es un criterio operativo, no una clasificación sismológica validada. La comparación EER-relacional ya incluye Natfy y Sismos. Las capturas PNG y la revisión real del PR siguen pendientes.
+
+El cambio de Adrian se ejecutó el 11/12/2026 sobre `sismos_p3_adrian`, copia de `datawarehouse`: crea `entidad_federativa` e `identificador_territorial` y liga las tres dimensiones con `clave_entidad`. Quedaron con estado 319,589 sismos (3 no se pueden asignar), y los 32 estados de población y de economía. La [consulta nueva](cambios/consulta-Actronix09.sql) cruza sismos, población y economía por estado; en la base original falla ([captura](capturas/cambio-Actronix09-consulta.png)).
 
 ### Evidencias reales del 18/10/2026
 

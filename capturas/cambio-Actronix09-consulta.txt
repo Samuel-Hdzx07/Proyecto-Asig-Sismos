@@ -1,0 +1,20 @@
+== Antes del cambio: base original datawarehouse
+ERROR:  relation "entidad_federativa" does not exist
+LINE 9:   FROM entidad_federativa ef
+               ^
+
+== Después del cambio: copia sismos_p3_adrian
+ clave_entidad |       nombre        | sismos_m5 | magnitud_max | poblacion | m5_por_millon_hab | produccion_bruta 
+---------------+---------------------+-----------+--------------+-----------+-------------------+------------------
+ 07            | Chiapas             |       624 |          8.2 |   5543828 |             112.6 |          1167026
+ 20            | Oaxaca              |       335 |          7.8 |   4132148 |              81.1 |          1333011
+ 12            | Guerrero            |       256 |          7.8 |   3540685 |              72.3 |           845427
+ 03            | Baja California Sur |       148 |          7.1 |    798447 |             185.4 |           846964
+ 14            | Jalisco             |       130 |          8.2 |   8348151 |              15.6 |         10854723
+ 16            | Michoacan de Ocampo |        90 |          8.1 |   4748846 |              19.0 |          2308033
+ 25            | Sinaloa             |        66 |            7 |   3026943 |              21.8 |          2229811
+ 02            | Baja California     |        61 |          7.2 |   3769020 |              16.2 |          4678906
+ 26            | Sonora              |        39 |          6.8 |   2944840 |              13.2 |          4086788
+ 06            | Colima              |        36 |            8 |    731391 |              49.2 |           597220
+(10 rows)
+
